@@ -1,4 +1,4 @@
-const CACHE = 'xilaflow-v3';
+const CACHE = 'xilaflow-v4';
 const ASSETS = [
   './',
   './index.html',
